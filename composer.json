@@ -44,6 +44,5 @@
         "phpcs": "./vendor/bin/phpcs .",
         "tests": "./vendor/bin/phpunit ./tests"
     },
-    "minimum-stability": "stable",
-    "prefer-stable": true
+    "minimum-stability": "stable"
 }
