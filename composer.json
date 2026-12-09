@@ -7,7 +7,7 @@
         "task",
         "jobs"
     ],
-    "license": "MIT",
+    "license": "GPL-3.0-only",
     "require": {
         "php": "^7.2|^8.0",
         "laravel/framework": "^5.8|6.*|7.*|8.*|9.*|^10.0|^11.0|^12.0|^13.0"
@@ -19,8 +19,8 @@
     },
     "authors": [
         {
-            "name": "Roberson Faria",
-            "email": "roberson.faria@gmail.com"
+            "name": "Accorin DevOps",
+            "email": "devops@accorin.com"
         }
     ],
     "autoload": {
